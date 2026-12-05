@@ -23,8 +23,7 @@
 		"resources": {
 		    "spritesheets": {
       "neo-hubSheet": [
-        "resources/*.png",
-		"resources/*.plist"
+        "resources/*.png"
          ]
      },
 		"files": [
