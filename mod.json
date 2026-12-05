@@ -28,7 +28,7 @@
      },
 		"files": [
 		"resources/shaders/*.glsl",
-        "resources/*"
+        "resources*.plist"
 	]
   },
 			
