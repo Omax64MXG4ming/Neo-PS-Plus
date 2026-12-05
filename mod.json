@@ -22,13 +22,13 @@
 	},
 		"resources": {
 		    "spritesheets": {
-      "neo-hubSheet": [
+      "neo-hub": [
         "resources/*.png"
          ]
      },
 		"files": [
 		"resources/shaders/*.glsl",
-        "resources*.plist"
+        "resources/*.plist"
 	]
   },
 			
