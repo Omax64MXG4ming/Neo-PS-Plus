@@ -23,12 +23,12 @@
 		"resources": {
 		    "spritesheets": {
       "neo-hub": [
-        "resources/*.png"
+        "resources/neo-hub/*.png"
          ]
      },
 		"files": [
 		"resources/shaders/*.glsl",
-        "resources/*.plist"
+        "resources/neo-hub/*.plist"
 	]
   },
 			
@@ -90,8 +90,8 @@
             "description": "how long till screensaver starts",
             "type": "int",
             "default": 60,
-            "min": 5,
-            "max": 300,
+            "min": 10,
+            "max": 1000,
             "control": {
                 "slider": true,
                 "arrows": true,
@@ -104,7 +104,7 @@
             "type": "int",
             "default": 10,
             "min": 10,
-            "max": 50,
+            "max": 100,
             "control": {
                 "slider": true,
                 "arrows": true
@@ -191,7 +191,7 @@
 			"type": "int",
 			"name": "Blur Passes",
 			"description": "The quality of the shader",
-			"min": 3,
+			"min": 1,
 			"max": 10,
 			"default": {
 				"win": 5,
